@@ -1,7 +1,7 @@
 {
   "author": "Haya__",
-  "id": "jp.haya.vpm",
-  "name": "Haya__ VPM",
+  "id": "jp.haya.vpm.supporter",
+  "name": "ぬりかさね 支援版",
   "packages": {
     "jp.haya.nurikasane": {
       "versions": {
@@ -43,5 +43,5 @@
       }
     }
   },
-  "url": "https://haya-shop.github.io/vpm/index.json"
+  "url": "https://haya-shop.github.io/vpm/supporter/index.json"
 }
