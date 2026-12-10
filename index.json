@@ -1,0 +1,47 @@
+{
+  "author": "Haya__",
+  "id": "jp.haya.vpm",
+  "name": "Haya__ VPM",
+  "packages": {
+    "jp.haya.nurikasane": {
+      "versions": {
+        "1.0.0-rc.1": {
+          "author": {
+            "name": "Haya__",
+            "url": "https://haya-shop.booth.pm/"
+          },
+          "description": "3Dで直接塗れる・グラデも作れるマスク作成ツール（CPU基準版）",
+          "displayName": "ぬりかさね / Nurikasane!",
+          "name": "jp.haya.nurikasane",
+          "type": "tool",
+          "unity": "2022.3",
+          "url": "https://haya-shop.github.io/vpm/packages/jp.haya.nurikasane/1.0.0-rc.1.zip",
+          "version": "1.0.0-rc.1",
+          "zipSHA256": "08c0d856a92e689cdf83b8bfa95b48d29c5ed915c7495e63c01a5d82ea020c23"
+        }
+      }
+    },
+    "jp.haya.nurikasane.supporter": {
+      "versions": {
+        "1.0.0-rc.1": {
+          "author": {
+            "name": "Haya__",
+            "url": "https://haya-shop.booth.pm/"
+          },
+          "description": "GPU高速化などの実験機能を先行体験できる支援版モジュール。通常版と同一バージョンが必須です",
+          "displayName": "ぬりかさね 支援版モジュール（ベータ先行体験）",
+          "name": "jp.haya.nurikasane.supporter",
+          "type": "tool",
+          "unity": "2022.3",
+          "url": "https://haya-shop.github.io/vpm/packages/jp.haya.nurikasane.supporter/1.0.0-rc.1.zip",
+          "version": "1.0.0-rc.1",
+          "vpmDependencies": {
+            "jp.haya.nurikasane": "1.0.0-rc.1"
+          },
+          "zipSHA256": "67fddcf62c4adb4ee3105f26217df6987fd596f87288c088af7d2543faa01ba8"
+        }
+      }
+    }
+  },
+  "url": "https://haya-shop.github.io/vpm/index.json"
+}
