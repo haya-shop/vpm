@@ -1,7 +1,7 @@
 {
   "author": "Haya__",
   "id": "jp.haya.vpm",
-  "name": "ぬりかさね 通常版",
+  "name": "Haya__ VPM",
   "packages": {
     "jp.haya.nurikasane": {
       "versions": {
@@ -18,6 +18,20 @@
           "url": "https://haya-shop.github.io/vpm/packages/jp.haya.nurikasane/1.0.0.zip",
           "version": "1.0.0",
           "zipSHA256": "b953df64f91220d37a41ec734f248abc9beda0927855724e41fba0353c5445ca"
+        },
+        "1.0.1": {
+          "author": {
+            "name": "Haya__",
+            "url": "https://haya-shop.booth.pm/"
+          },
+          "description": "3Dで直接塗れる・グラデも作れるマスク作成ツール（CPU基準版）",
+          "displayName": "ぬりかさね / Nurikasane!",
+          "name": "jp.haya.nurikasane",
+          "type": "tool",
+          "unity": "2022.3",
+          "url": "https://haya-shop.github.io/vpm/packages/jp.haya.nurikasane/1.0.1.zip",
+          "version": "1.0.1",
+          "zipSHA256": "b27fb76feb1e9e8c8808114b408d1c3b9dd54786bf71d235acc323ba77d93fec"
         }
       }
     }
